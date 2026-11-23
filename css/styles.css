@@ -2293,6 +2293,19 @@ footer p {
     font-family: 'Montserrat', sans-serif;
 }
 
+.uzi-checkup-old {
+    margin-top: 6px;
+    font-size: 0.95rem;
+    color: var(--light-text);
+    opacity: 0.8;
+}
+
+@media (min-width: 769px) {
+    .uzi-checkup-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 768px) {
     .uzi-areas-grid {
         grid-template-columns: repeat(2, 1fr);

@@ -62,7 +62,8 @@ const translations = {
         exp1: '<span class="date">2020–2022</span> Фельдшер, поликлиника #8',
         exp2: '<span class="date">2022–2023</span> ВОП, Infinite life',
         exp3: '<span class="date">2020–2026</span> Стажировка в UMC: ведение пациентов с эндокринными и метаболическими нарушениями.',
-        exp4: '<span class="date">2023–Н.В.</span> Врач-эндокринолог и диетолог, клиника Somera Clinic, г. Астана.',
+        exp4: '<span class="date">2023–02.2026</span> Врач-эндокринолог и диетолог, клиника Somera Clinic, г. Астана.',
+        exp5: '<span class="date">2026–Н.В.</span> Частная практика: врач-эндокринолог и диетолог, г. Астана.',
         
         // Services
         servicesTitle: 'Какие проблемы я решаю',
@@ -211,7 +212,8 @@ const translations = {
         exp1: '<span class="date">2020–2022</span> фельдшер, № 8 емхана',
         exp2: '<span class="date">2022–2023</span> ЖПД, Infinite life',
         exp3: '<span class="date">2020–2026</span> UMC тағылымдамасы: эндокриндік және метаболикалық бұзылулары бар науқастарды басқару.',
-        exp4: '<span class="date">2023–Н.В.</span> эндокринолог-дәрігер және диетолог, Somera Clinic клиникасы, Астана қ.',
+        exp4: '<span class="date">2023–02.2026</span> эндокринолог-дәрігер және диетолог, Somera Clinic клиникасы, Астана қ.',
+        exp5: '<span class="date">2026–қазір</span> Жеке практика: эндокринолог-дәрігер және диетолог, Астана қ.',
         
         // Services
         servicesTitle: 'Мен қандай мәселелерді шешемін',
@@ -381,23 +383,6 @@ function updatePageContent(lang) {
 // Initialize language on page load
 switchLanguage(currentLang);
 
-// ==================== LOADER ====================
-// Прячем лоадер сразу после готовности разметки, не дожидаясь загрузки всех
-// картинок (они грузятся лениво). Страховочный таймер — на случай ошибок.
-function hideLoader() {
-    const loader = document.querySelector('.loader');
-    if (loader) {
-        loader.classList.add('hidden');
-    }
-}
-
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', hideLoader);
-} else {
-    hideLoader();
-}
-window.addEventListener('load', hideLoader);
-setTimeout(hideLoader, 3000);
 
 // ==================== PARTICLES ====================
 function createParticles() {
